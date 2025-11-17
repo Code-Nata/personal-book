@@ -1,0 +1,109 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: antiquewhite;
+}
+nav ul {
+    font-family: sans-serif;
+    list-style: none; /* Quita los puntos de la lista */
+    display: flex; /* Coloca los elementos en línea */
+    top: 0;
+    left: 0;
+    gap: 20px; /* Espacio entre los elementos */
+    padding: 20px;
+    margin: 0;
+    background-color: antiquewhite;
+ }
+
+nav li a {
+    text-decoration: none; /* Quita el subrayado */
+    color: black; /* Color del texto */
+    font-weight: bold;
+    transition: color 0.3s;
+    }
+
+nav li a:hover {
+    color: grey; /* Cambia de color al pasar el mouse */
+    }
+section{
+    height: 100dvh;
+    display: flex;
+    position: relative;
+    justify-content: center;
+    align-items: self-start;
+    gap: 20px;
+    padding: 20px;
+}
+.cuadro{
+    height: 500px;
+    width: 100%;
+    background-color: rgb(232, 193, 142);
+    gap: 20px;
+    display: flex; /* Esto hace que el contenido (el <p>) se pueda centrar */
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; 
+    border-radius: 12px; 
+    text-align: center; 
+    padding: 20px;
+    border: 3px solid rgb(206, 171, 125);
+    overflow: hidden;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+}
+h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 3em;
+    margin: 0;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+    z-index: 1;
+}
+p{
+    font-family: sans-serif;
+    font-weight: lighter;
+    font-size: 1em;
+    margin: 0;
+    padding: 0; 
+    margin-top: 0px;
+    padding: 0 40px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+    z-index: 1;
+
+}
+.cuadro:nth-child(1){
+    background-image: url(../Noruega.jpg);
+    background-size: cover;
+    background-position: center center; /* centra la imagen */
+    background-repeat: no-repeat;
+    opacity: 0.45;
+    z-index: 0;
+    border-radius: 12px;
+    transition: opacity 1s ease;
+}
+.cuadro:nth-child(2){
+    background-image: url(../México.jpg);
+    background-size: cover;
+    background-position: center center; /* centra la imagen */
+    background-repeat: no-repeat;
+    opacity: 0.45;
+    z-index: 0;
+    border-radius: 12px;
+    transition: opacity 1s ease;
+}
+.cuadro:nth-child(3){
+    background-image: url(../España.jpg);
+    background-size: cover;
+    background-position: center center; /* centra la imagen */
+    background-repeat: no-repeat;
+    opacity: 0.45;
+    z-index: 0;
+    border-radius: 12px;
+    transition: opacity 1s ease;
+}
+.cuadro:hover{
+    opacity: 100;
+}
